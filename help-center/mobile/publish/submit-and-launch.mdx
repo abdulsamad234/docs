@@ -1,0 +1,103 @@
+---
+title: "Submit for review and launch"
+description: "Build the store version of your branded app, submit it to the App Store and Google Play, follow the review status, handle a rejection, launch when you're ready and share the app with the launch kit."
+keywords: ["submit app for review referly", "app store review status custom app", "google play review status", "app rejected resubmit", "launch custom app", "launch kit smart link qr", "reviewer demo account app store"]
+---
+Once your test version works, you build the store version, send it to Apple and Google, and press **Launch** when they approve it. These are the **Submit** and **Launch** parts of the Publish step.
+
+**Before you start**
+
+- Both store pages are finished. See [Finish your App Store page](/help-center/mobile/publish/app-store-page) and [Finish your Google Play page](/help-center/mobile/publish/google-play-page).
+- You've sent yourself a test notification. See [Build and test your app](/help-center/mobile/publish/build-and-test#send-yourself-a-test-push).
+- The reviewer account exists. See [Reviewer sign-in](#reviewer-sign-in).
+
+![The Submit part in Referly: the review timeline, the Build store version button and the Submit for review rows for the App Store and Google Play, each with Refresh status](/images/help-center/mobile/publish/submit-for-review.png)
+
+1. **Build store version** starts the build the stores review.
+2. **Refresh status** asks the store for the latest review status.
+
+## Reviewer sign-in
+
+Apple and Google sign in to your app before they approve it. A failed sign-in is the most common reason apps are rejected. Referly makes a sign-in just for them in **Listing → Reviewer account** and sends it to Apple with every submission.
+
+- **Affiliate apps:** select **Create reviewer account**. Referly makes an approved demo affiliate in your program with a made-up email address only this app accepts, and a fixed sign-in code. It appears in your affiliate list as **App Store Reviewer**. It never refers anyone, so it earns nothing. Keep it while your app is in the stores: Apple and Google sign in again to review every update.
+- **Client apps (agencies):** choose the **Client program it can see** (a test or demo program is best), then select **Create reviewer account**. Referly makes a view-only team member of that one program with a generated password. It can only sign in through your client app, not the web dashboard or the Referly app.
+
+![The reviewer sign-in step of a client app's Content part in Referly, marked Done, with the See the reviewer account button](/images/help-center/mobile/publish/client-app-reviewer-sign-in.png)
+
+1. The Publish step shows whether the reviewer sign-in is ready, and opens the Listing step where you create or check it.
+
+Then:
+
+1. Select **Auto-draft** under **Notes for the reviewer** so the notes include the sign-in.
+2. In Play Console, add the same sign-in under **Sign-in details** in App content. See [Answer the App content questions](/help-center/mobile/publish/google-play-page#answer-the-app-content-questions).
+
+The reviewer sign-in stops working 30 days after the latest of: your app going live, your latest submission, or the account's creation. Every new submission opens it again, so it works whenever a reviewer needs it without staying open for good.
+
+## Build the store version
+
+Under **Build the store version**, pick both platforms and select **Build store version**. This is the version the stores review and people install. It takes 15 to 40 minutes per platform.
+
+Build a new store version whenever the editor shows **Needs app update** for a change: the app name, icon, splash screen, fonts and sign-in options are built into the app. Other design changes reach the app without a new version.
+
+## Submit to the App Store
+
+Under **Submit to the App Store**, check the version and select **Submit for review**. Referly:
+
+1. Waits until Apple has finished processing the build.
+2. Attaches it to a new App Store version with manual release.
+3. Sends your listing in every language, the screenshots, categories, age rating answers, reviewer contact, demo login and notes.
+4. Submits the version for review.
+
+## Submit to Google Play
+
+Under **Submit to Google Play**, check the version and select **Submit for review**. Referly sends your store page and puts the version on the **Closed testing** track, which Google reviews.
+
+<Warning>
+The very first time, Google refuses releases from any service until your app has been published once. Referly shows **One more click in Play Console**: create the first production release yourself and send it for review. See [Send the first release yourself](/help-center/mobile/publish/google-play-page#send-the-first-release-yourself).
+</Warning>
+
+## Review times and statuses
+
+Apple and Google usually take one to seven days. Google can take longer for a brand-new developer account. Referly checks the status regularly; select **Refresh status** to check now.
+
+| Status | What it means |
+| --- | --- |
+| Waiting for review | Apple has the version and hasn't started reviewing it. |
+| In review | The store is reviewing it. On Google Play this status stays until the release is live, because Google doesn't tell any service when its review ends. |
+| Approved, waiting for launch | Apple approved it. It waits for you to press **Launch**. |
+| Rejected / Listing rejected / Build rejected | The store sent it back. The reviewer's message is shown under the status. |
+| Didn't go through | Referly couldn't hand the version to the store. The message under it says why. |
+| Live | People can download it. |
+
+## If your app is rejected
+
+1. Read the reviewer's message under the status. Apple's full message is in App Store Connect → your app → **App Review**.
+2. Fix what it names. Most often that's the reviewer sign-in, a privacy answer, or a link in the listing.
+3. If you changed something built into the app, build a new store version.
+4. Select **Send again**.
+
+If a submission shows **Didn't go through** and **Submit for review** stays greyed out, contact Referly support: the stuck submission has to be cleared before you can send again.
+
+## Launch
+
+![The Launch part in Referly with the App Store and Google Play rows](/images/help-center/mobile/publish/launch.png)
+
+- **App Store:** when Apple approves, the row shows **Approved, waiting for you**. Select **Launch** when you're ready; Apple releases the version, and it can take up to a day to show in every country.
+- **Google Play:** Google publishes your first release when its review passes, unless you turned on Managed publishing in Play Console. For later versions that Referly sent to Closed testing, open Play Console → **Test and release** → **Closed testing** and promote the release to **Production**. Select **Refresh status** in Referly afterwards; the row turns **Live**.
+
+## Share the app
+
+When the app is live, the **Launch kit** appears:
+
+- A **smart link** that sends iPhones to the App Store and Android phones to Google Play, and its **QR code**.
+- The official **store badges**.
+- An **announcement draft** you can copy into an announcement or email.
+- For affiliate apps, a **Portal banner** switch (a "Get the app" banner in your affiliate portal) and an **Email footer badges** switch (store badges at the bottom of your program emails).
+
+For client apps, there's no portal banner or email badges: your clients see the app on their dashboard's **Mobile App → Download Mobile App** page as soon as it's live.
+
+![The launch kit of an agency client app with the smart link, QR code, store badges, the note about the Download Mobile App page and the announcement draft](/images/help-center/mobile/publish/client-app-launch-kit.png)
+
+1. Where your clients find the app.
+2. A ready-made announcement for your clients.

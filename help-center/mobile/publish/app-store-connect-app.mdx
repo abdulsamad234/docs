@@ -1,0 +1,69 @@
+---
+title: "Create your app in App Store Connect"
+description: "Register your branded app's bundle ID in your Apple account, create the app record in App Store Connect with the values Referly shows, and check it from the Publish step."
+keywords: ["register bundle id apple", "create app record app store connect", "new app app store connect", "app store connect sku", "bundle id not in dropdown", "custom app app record"]
+---
+Apple doesn't let any service create an app's record for you, so this is one short form in your Apple account. First you register the app's ID (its **bundle ID**), then you create the record that uses it. This covers steps 4 and 5 of the **Apple** part of the Publish step.
+
+**Before you start**
+
+- The App Store Connect key is connected and shows **Checked with Apple**. See [Connect your Apple account](/help-center/mobile/publish/connect-apple).
+- You're the Account Holder or an Admin of the Apple team.
+
+<Note>
+Apple only shows these pages after you sign in, so the Apple-side steps are written out. The screenshots show the Referly side.
+</Note>
+
+## Register the bundle ID
+
+The bundle ID is your app's permanent ID at Apple, like `com.yourcompany.affiliates`. Affiliates never see it. App Store Connect only offers bundle IDs that are already registered in your account, so register it before you create the record.
+
+![Step 4 of the Apple part in Referly with the Bundle ID field and the Register a bundle ID link](/images/help-center/mobile/publish/apple-bundle-id.png)
+
+1. Check the **Bundle ID** in Referly. Referly suggests one; change it if you want your own (lowercase words and dots), then select **Save**.
+2. Select **Register a bundle ID**. Apple's Identifiers page opens.
+
+Then, on Apple's page:
+
+1. Select **App IDs**, then **Continue**.
+2. Select **App**, then **Continue**.
+3. **Description:** your app's name. **Bundle ID:** choose **Explicit** and paste the bundle ID exactly as it is in Referly.
+4. Leave the capabilities as they are. Referly turns on push notifications, links and Sign in with Apple itself when it builds.
+5. Select **Continue**, then **Register**.
+
+<Warning>
+The bundle ID can't change once the app exists in App Store Connect. Referly locks the field as soon as the record is found or the first iPhone build starts.
+</Warning>
+
+## Create the app record
+
+Referly shows every value the form asks for, each with a **Copy** button.
+
+![Step 5 of the Apple part in Referly with the values to paste into App Store Connect and the Check button](/images/help-center/mobile/publish/apple-app-record.png)
+
+1. Copy each value into Apple's form.
+2. Select **Check** when you've created the record.
+
+In App Store Connect:
+
+1. Open [Apps](https://appstoreconnect.apple.com/apps), select **+** and then **New App**.
+2. **Platforms:** tick **iOS**.
+3. **Name:** your app's name as Referly shows it. It's what the App Store shows under the icon; your listing can change it later.
+4. **Primary Language:** the language Referly shows.
+5. **Bundle ID:** pick the bundle ID you registered from the list.
+6. **SKU:** paste Referly's value. It's your own reference and is never shown to the public.
+7. **User Access:** **Full Access**.
+8. Select **Create**.
+
+## Check it in Referly
+
+Back in Referly, select **Check**. Referly looks for an app with your bundle ID in App Store Connect. When it finds it, the step turns green and the button reads **Found · check again**.
+
+Next: [Finish your App Store page](/help-center/mobile/publish/app-store-page).
+
+## If the bundle ID is missing
+
+- **The bundle ID isn't in Apple's list.** It isn't registered yet, or it was registered with a typo. Repeat [Register the bundle ID](#register-the-bundle-id) and make sure the text matches Referly exactly.
+- **"The name is already in use."** App names are unique on the App Store. Pick another name here, then use the same name in your Referly listing.
+- **"You can't add an app until the Account Holder signs the latest agreement."** The Account Holder accepts it under **Business** in App Store Connect.
+- **Check says "No app with bundle ID … in App Store Connect yet".** The record isn't created, or it uses a different bundle ID from the one saved in Referly.

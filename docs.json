@@ -295,6 +295,30 @@
             ]
           },
           {
+            "group": "Mobile apps",
+            "pages": [
+              "help-center/mobile/overview",
+              "help-center/mobile/push-notifications",
+              "help-center/mobile/custom-app",
+              {
+                "group": "Publish your app",
+                "pages": [
+                  "help-center/mobile/publish/overview",
+                  "help-center/mobile/publish/apple-developer-account",
+                  "help-center/mobile/publish/connect-apple",
+                  "help-center/mobile/publish/app-store-connect-app",
+                  "help-center/mobile/publish/app-store-page",
+                  "help-center/mobile/publish/google-play-account",
+                  "help-center/mobile/publish/google-play-app",
+                  "help-center/mobile/publish/connect-google-play",
+                  "help-center/mobile/publish/google-play-page",
+                  "help-center/mobile/publish/build-and-test",
+                  "help-center/mobile/publish/submit-and-launch"
+                ]
+              }
+            ]
+          },
+          {
             "group": "Program settings",
             "pages": [
               {
@@ -440,6 +464,7 @@
               "help-center/agencies/feature-access",
               "help-center/agencies/payment-exemption",
               "help-center/agencies/white-label",
+              "help-center/agencies/client-app",
               "help-center/agencies/custom-domain",
               "help-center/agencies/billing"
             ]
@@ -486,6 +511,7 @@
                   "help-center/affiliates/my-programs",
                   "help-center/affiliates/my-team",
                   "help-center/affiliates/notifications",
+                  "help-center/affiliates/mobile-app",
                   "help-center/affiliates/postback-url",
                   "help-center/affiliates/access-issues"
                 ]

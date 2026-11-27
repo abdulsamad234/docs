@@ -1,0 +1,82 @@
+---
+title: "Finish your Google Play page"
+description: "The Play Console items Google doesn't let any service fill in for you: the App content declarations, the Data safety answers for your branded app, the category and 512 px icon, and sending the very first release for review yourself."
+keywords: ["play console app content", "google play data safety affiliate app", "play console target audience content rating", "draft app only releases with status draft", "send for review play console", "google play 512 icon"]
+---
+When you submit, Referly sends your app's title, short and full description, phone and tablet screenshots, feature graphic and contact details to Google Play. Google asks a few more questions only you can answer, and it holds the very first release of a new app until you send it yourself. This is step 7 of the **Google Play** part of the Publish step.
+
+![Step 7 of the Google Play part in Referly listing App content, Data safety, Category and 512 px icon, and First release](/images/help-center/mobile/publish/play-store-page.png)
+
+1. **512 px icon** downloads your app icon in the size Google Play's store listing needs.
+
+**Before you start**
+
+- Google Play is connected in Referly. See [Connect Google Play](/help-center/mobile/publish/connect-google-play).
+- Your Referly listing is complete, including the privacy policy link and the reviewer account (affiliate apps).
+
+<Note>
+Play Console is behind Google's sign-in, so these steps are written out.
+</Note>
+
+## Answer the App content questions
+
+In Play Console, open your app → **Monitor and improve** → **Policy and programs** → **App content**. Google lists each declaration under **Needs attention**. Start each one, answer, and save.
+
+| Declaration | What to answer |
+| --- | --- |
+| Privacy policy | The same privacy policy link as in your Referly listing. |
+| Sign-in details (app access) | Choose that some functionality is restricted, and add the sign-in from **Listing → Reviewer account** in Referly: the email as the user name, and the code (affiliate apps) or password (client apps) as the password. |
+| Ads | **No**, the app has no ads. |
+| Content rating | Start the questionnaire, choose the category that fits (a utility, productivity or communication app), and answer **No** to the content questions unless your own material needs a **Yes**. |
+| Target audience and content | **18 and over**. |
+| Data safety | See [the answers below](#data-safety-answers). |
+| Government apps | **No**. |
+| Financial features | Google asks this to find banking, lending and trading apps. Your app only shows earnings and lets people enter where their payouts go, so it doesn't provide financial features. |
+| Health | **No** health features. |
+| Advertising ID | If Google asks, the app doesn't use the advertising ID for ads or analytics. |
+
+## Data safety answers
+
+Open **Data safety** in the same App content page and select **Start**.
+
+1. **Does your app collect or share any of the required user data types?** Yes.
+2. **Is all of the user data collected by your app encrypted in transit?** Yes.
+3. **Which account creation methods does your app support?** Choose the ones you turned on in **Design → Login** (email, Google, Apple).
+4. Tick the data types below. Everything else is **not collected**. For each one, data is **collected**, **not shared** (Referly processes it for you, which Google doesn't count as sharing), and **not processed ephemerally**.
+
+| Category → type | Required or optional | Purposes |
+| --- | --- | --- |
+| Personal info → Name | Required | App functionality, Account management |
+| Personal info → Email address | Required | App functionality, Account management |
+| Personal info → Phone number (only if your sign-up form asks for it) | Optional | App functionality |
+| Financial info → Other financial info (payout details, affiliate apps only) | Optional | App functionality |
+| Photos and videos → Photos (profile photo, message attachments) | Optional | App functionality |
+| Messages → Other in-app messages (if Messages is on) | Optional | App functionality |
+| App activity → App interactions | Required | Analytics |
+| App info and performance → Crash logs | Required | Analytics, App functionality |
+| Device or other IDs → Device or other IDs (for notifications) | Required | App functionality |
+
+5. **Can people request that their data is deleted?** Yes: the app has **Delete account** in its settings.
+6. Review the preview and select **Submit**.
+
+Client apps for agencies leave out **Phone number** and **Other financial info**. If your program collects more or less than the defaults, match the answers to what your app really collects.
+
+## Store settings and icon
+
+1. Open **Grow users** → **Store presence** → **Store settings** and choose the **App category** that matches the one in your Referly listing. Google doesn't let Referly set the category.
+2. Open **Main store listing**. Referly fills in the text, screenshots and feature graphic when you submit. Upload the **App icon** yourself: a 512 × 512 PNG. Download it from Referly with **512 px icon**.
+
+## Send the first release yourself
+
+Until your app has been published once, Google only accepts **draft** releases from any service, Referly included. So the very first time:
+
+1. In Referly, select **Submit for review** under **Submit to Google Play**. Referly uploads your store page. Google refuses to release the version, and Referly shows **One more click in Play Console**.
+2. In Play Console, open your app → **Test and release** → **Production** → **Create new release**.
+3. Select **Add from library** and pick the version Referly built (the number matches the store version in Referly).
+4. Select **Next**, then **Save**.
+5. Open **Publishing overview** and select **Send changes for review**.
+6. Back in Referly, select **Refresh status** under **Submit to Google Play** now and then. When Google approves and publishes the release, the status turns **Live**.
+
+If your Play account is a personal account, release to **Closed testing** instead of Production until Google grants production access. See [the 12-tester rule](/help-center/mobile/publish/google-play-account#personal-accounts-and-the-12-tester-rule).
+
+Next: [Build and test your app](/help-center/mobile/publish/build-and-test).
