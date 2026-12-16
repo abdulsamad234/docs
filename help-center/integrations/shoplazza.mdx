@@ -14,7 +14,7 @@ Referly connects to Shoplazza through an app you install from Shoplazza. After y
 | --- | --- |
 | **Clicks on affiliate links** | The app installs a storefront tracker automatically. Verify it and test your published storefront. |
 | **Paid orders** | Referly processes paid orders associated with an affiliate through a supported link or coupon. |
-| **Discount-code attribution** | Yes. Create or sync a Shoplazza discounts in Referly and assign its promo code to an affiliate. |
+| **Discount-code attribution** | Yes. Create or sync a Shoplazza discount in Referly and assign its promo code to an affiliate. |
 | **Products and collections** | Product data supports [product-based commissions](/help-center/getting-started/commissions/product-based); coupon settings also support product and collection targeting. |
 | **Tax and shipping** | Order amounts include tax and shipping data, which can be excluded from commissions in your program settings. |
 | **Refunds and cancellations** | Refund notifications and certain order-status updates can reverse an eligible recorded sale. Cancellation and deletion notifications alone do not reverse a sale. See [Refunds and cancellations](#refunds-and-cancellations). |
@@ -32,22 +32,94 @@ You'll need:
 
 ## Step 1: Install the Referly app
 
-<Steps>
-  <Step title="Open the app in Shoplazza">
-    Find Referly in the Shoplazza App Store and start the installation from your store's admin.
-  </Step>
-  <Step title="Approve the permissions">
-    Review the access Shoplazza requests and approve the installation. Referly uses the connection to install tracking and work with orders, products and discounts.
-  </Step>
-  <Step title="Connect a Referly program">
-    Sign in to Referly, or create an account if needed. Choose the affiliate program that should receive this store's orders. If you need a program, follow the setup flow to create one.
-  </Step>
-  <Step title="Check the connection">
-    In your program's **Settings → Integrations**, open **Shoplazza** and check that the store is connected. If setup reports a tracking or connection problem, resolve it before sending affiliates to your store.
-  </Step>
-</Steps>
+1. Sign in to your Shoplazza admin. Open **Apps**, then select **Visit Shoplazza App Store**.
 
-![The Shoplazza guide in Referly's integration setup, with step 1 Connect your Shoplazza store and its Install the Referly app on Shoplazza button, and step 2 Verify the tracking script](/images/help-center/integrations/shoplazza-connect-dialog.png)
+   ![The Apps page in Shoplazza, with Visit Shoplazza App Store highlighted](/images/integrations/shoplazza/app-store.png)
+
+2. Search for **Referly** in the App Store.
+
+   ![Search results for Referly in the Shoplazza App Store](/images/integrations/shoplazza/search-referly.png)
+
+3. Select **Install** on the Referly app.
+
+   ![The Install button on the Referly app listing](/images/integrations/shoplazza/install-app.png)
+
+4. Review the requested permissions, including access needed for products, orders, customers and discounts, then select **Install App**. Shoplazza redirects you to Referly.
+
+   ![The Shoplazza app authorization screen with Install App highlighted](/images/integrations/shoplazza/authorize-app.png)
+
+You can also start from Referly's integration setup, using **Install the Referly app on Shoplazza**, then continue in Shoplazza:
+
+![The Shoplazza guide in Referly's integration setup, with buttons to install the app and verify the tracking script](/images/help-center/integrations/shoplazza-connect-dialog.png)
+
+## Step 2: Sign in or create your Referly account
+
+If you already have a Referly account, sign in with the account that owns the program you want to connect. Otherwise, select **Sign up**, enter your email, and follow the prompts to create a password and account.
+
+![The Referly login page with the Sign up link highlighted](/images/integrations/shoplazza/sign-in.png)
+
+For a new account, open the verification email and follow its link. On the Referly page, select **Confirm my email**. If the email doesn't arrive, check your spam or promotions folder and use the resend option.
+
+![The Referly email verification page with the Confirm my email button](/images/integrations/shoplazza/verify-email.png)
+
+## Step 3: Choose or create your affiliate program
+
+Review the store name and domain on the connection screen. If you already have a program, choose the program that should receive this store's orders. If you don't have one, select **Create a program**.
+
+![The Shoplazza connection screen offering to create a program](/images/integrations/shoplazza/connect-store.png)
+
+### Set up a new program
+
+If you're creating a program, the onboarding flow walks you through these steps:
+
+1. **Business details:** choose the business type and category that best describe your store, then select **Continue**.
+
+   ![The onboarding screen for choosing a business type and category](/images/integrations/shoplazza/business-type.png)
+
+   The selected options in the screenshots are examples; choose the ones that fit your business.
+
+2. **Website URL:** enter your published Shoplazza storefront URL and select **Continue**.
+
+   ![The website URL field in program setup](/images/integrations/shoplazza/store-url.png)
+
+3. **Program details:** enter a program name and affiliate portal subdomain, and upload a logo if you'd like. Affiliates use the portal to register, sign in and view their performance and payouts. You can add a custom domain later. Select **Create Program**.
+
+   ![Program name, affiliate portal subdomain and logo fields in onboarding](/images/integrations/shoplazza/program-details.png)
+
+4. **Rewards:** choose cash or non-cash rewards and configure when and how much affiliates earn. Select **Continue** when you're finished.
+
+   ![The choice between cash and non-cash affiliate rewards](/images/integrations/shoplazza/reward-type.png)
+
+### Configure rewards
+
+For **cash rewards**, select the event that earns a reward and the amount. For purchases, you can configure commission frequency and recurring limits as shown in the setup flow.
+
+![Cash reward setup with the new lead option selected](/images/integrations/shoplazza/cash-rewards.png)
+
+![Purchase reward settings, including commission frequency and amount](/images/integrations/shoplazza/purchase-commission.png)
+
+
+For **non-cash rewards**, choose a coupon or custom credits and the event that earns the reward. To issue a Shoplazza discount coupon as the affiliate's reward, choose **Coupon**, select **Shoplazza** as the source, then configure the percentage or fixed discount and the other available coupon settings.
+
+![The non-cash reward options in program setup](/images/integrations/shoplazza/non-cash-rewards.png)
+
+![Shoplazza selected as the coupon source](/images/integrations/shoplazza/shoplazza-coupon-source.png)
+
+![Percentage and fixed-amount coupon reward settings](/images/integrations/shoplazza/coupon-reward-settings.png)
+
+These are rewards for your affiliates. Separately, you can assign discount codes to affiliates for their customers to use, as described in [Discount codes](#discount-codes).
+
+## Step 4: Connect your store and finish setup
+
+At the end of new-program setup, select **Connect your Shoplazza store** to link the authorized store to the program. Wait for the connection to complete.
+
+![The completed program setup screen with Connect your Shoplazza store highlighted](/images/integrations/shoplazza/connect-program.png)
+
+![The Shoplazza store connecting to the new program](/images/integrations/shoplazza/connecting-store.png)
+
+If prompted, choose a plan and complete the trial or payment steps shown. Review the amount due and the trial and billing terms at checkout, as offers can vary. Once setup is complete, you can open your Referly dashboard.
+
+In your program's **Settings → Integrations**, open **Shoplazza** and check that the store is connected. If setup reports a tracking or connection problem, resolve it before sending affiliates to your store.
 
 ### What the app sets up for you
 
@@ -59,19 +131,17 @@ You'll need:
   The Shoplazza integration view in Referly shows connection status and lets you disconnect. Start a new installation from Shoplazza rather than expecting an install button in that view.
 </Note>
 
-## Step 2: Verify tracking
+## Step 5: Verify tracking
 
 Open the integration setup in Referly and verify your **published storefront URL**, not your Shoplazza admin address. Then open an affiliate link in a private window and check that the click appears in Referly.
 
 The script records the visit and attempts to carry attribution through the cart. Different themes, cart operations and checkout paths may behave differently, so continue with the paid-order test below.
 
-{/* TODO screenshot: Shoplazza connection and storefront verification */}
-
-## Step 3: Choose how affiliates will promote you
+## Step 6: Choose how affiliates will promote you
 
 ### Referral links
 
-Give affiliates their Referly links and enable link tracking in [Tracking methods](/help-center/settings/program/tracking-methods). Test the same shopping journey your customers use, including adding products to the cart and completing checkout. Make sure your store URL is included in the **Landing Page URL** section
+Give affiliates their Referly links and enable link tracking in [Tracking methods](/help-center/settings/program/tracking-methods). Test the same shopping journey your customers use, including adding products to the cart and completing checkout. Make sure your store URL is included in the **Landing Page URLs** section.
 
 ### Discount codes
 
@@ -85,7 +155,7 @@ For a paid order, Referly looks for the referral carried with the cart and can a
 
 Cart attribution can be unavailable or conflicting if the required information does not reach the order. In that case, don't assume a click means the sale was credited. Check the order and reward in Referly and contact support if a test order is missing.
 
-## Step 4: Place a test order
+## Step 7: Place a test order
 
 <Steps>
   <Step title="Copy an affiliate link">
@@ -105,9 +175,27 @@ Cart attribution can be unavailable or conflicting if the required information d
   </Step>
 </Steps>
 
-{/* TODO screenshot: Shoplazza test order and reward in Referly */}
+## Managing your program
 
-![referly-ecwid-sale](https://qnthgdfusotvjgaxpfie.supabase.co/storage/v1/object/public/public-assets/docs/uploads/1784771105962-888315-final-referly-ecwid-sale-1784771105457.png)
+### Find your affiliate portal
+
+In **Settings → Program Details → General**, find your **Affiliate Portal Subdomain**. Share the portal link with potential affiliates so they can apply and manage their referrals.
+
+![Affiliate Portal Subdomain in program settings](/images/integrations/shoplazza/portal-subdomain.png)
+
+### Manage affiliates
+
+Open **Affiliates** to review applications and approve affiliates. You can also add or invite affiliates from the dashboard. Once approved, affiliates can use their tracking links and begin promoting your store.
+
+### Monitor sales and rewards
+
+Open **Rewards** to review referred customers, the affiliate, revenue, reward amount, date and payout status. Check the underlying sale when you need more detail or need to investigate a commission.
+
+### Process payouts
+
+Open **Payouts** to review eligible earnings and payout batches. How you send payments depends on your configured payout method: some are handled through a connected service, while manual transfers are paid outside Referly and then recorded as paid. See [Payouts overview](/help-center/manage/payouts/overview).
+
+![An example of payout batches and their statuses](/images/integrations/shoplazza/payout-batches.png)
 
 ## Refunds and cancellations
 
@@ -126,6 +214,9 @@ Previously recorded affiliates, customers, sales and rewards remain in Referly. 
 ## Troubleshooting
 
 <AccordionGroup>
+  <Accordion title="I didn't receive the verification email">
+    Check your spam, junk and promotions folders, then use **Resend verification email** on the Referly sign-up page. If it still doesn't arrive, contact support.
+  </Accordion>
   <Accordion title="The tracking script isn't detected">
     Confirm the store is connected, allow setup a little time, and verify the published storefront URL. If the connection reports a tracking issue, reconnect from Shoplazza or contact support.
   </Accordion>
@@ -136,12 +227,37 @@ Previously recorded affiliates, customers, sales and rewards remain in Referly. 
     Confirm coupon tracking is enabled, the coupon is connected or synced in Referly, and the promo code is assigned to the intended affiliate. Test without a competing affiliate link to isolate the code.
   </Accordion>
   <Accordion title="I can't connect my store">
-    Restart installation from the Shoplazza admin and sign in to the Referly account that owns the intended program. An installation can expire; start again if prompted. If another program already owns the store, disconnect it there first.
+    Check that you're signed in to your Shoplazza admin and that Referly is installed. Restart installation from Shoplazza and sign in to the Referly account that owns the intended program. An installation can expire; start again if prompted. If another program already owns the store, disconnect it there first. If installation still fails, try another browser or contact support with your store domain.
+  </Accordion>
+  <Accordion title="The commission amount is wrong">
+    Review your commission plan, product rules and any exclusions. Check the order and reward details, then contact support with the order and affiliate details if the amount still looks wrong.
   </Accordion>
   <Accordion title="A refund didn't reverse the reward">
     Confirm the order was recorded in Referly and review the reward's status and hold period. Paid-out or otherwise ineligible rewards may need a manual adjustment.
   </Accordion>
 </AccordionGroup>
+
+## Frequently asked questions
+
+<AccordionGroup>
+  <Accordion title="How long does it take for a sale to appear?">
+    Referly processes the order when Shoplazza reports it as paid. If a paid test order doesn't appear, check the affiliate attribution and see [Troubleshooting](#troubleshooting).
+  </Accordion>
+  <Accordion title="Can I change commission rates or offer different rates to affiliates?">
+    Yes. You can update your commission settings and set different rates for affiliates. Review the applicable plan and rules before making changes.
+  </Accordion>
+  <Accordion title="Can I connect different Shoplazza stores to different programs?">
+    Yes. Connect each store to the Referly program that should receive its orders.
+  </Accordion>
+  <Accordion title="Which payout methods can I use?">
+    Available methods depend on your setup and location. See [Payout methods](/help-center/manage/payouts/payout-methods) for the available options.
+  </Accordion>
+  <Accordion title="Can I temporarily deactivate an affiliate?">
+    Yes. Open the affiliate's record in **Affiliates** and use its management menu to deactivate the affiliate. Review any existing rewards separately.
+  </Accordion>
+</AccordionGroup>
+
+For further help, use the support options in your Referly dashboard or visit [Shoplazza support](https://help.shoplazza.com) for Shoplazza-specific questions.
 
 ## Related
 
