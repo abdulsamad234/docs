@@ -1,0 +1,181 @@
+---
+title: "FluentCart"
+description: "Connect FluentCart to Referly with the WordPress plugin to track affiliate links, paid orders and coupon codes. Install the plugin, verify your connection and test your store."
+keywords: ["fluentcart affiliate tracking", "fluentcart affiliate program", "referly fluentcart integration", "fluentcart affiliate coupons", "fluentcart referral links", "wordpress affiliate plugin", "fluentcart affiliate commissions"]
+---
+
+Referly connects to FluentCart through the Referly WordPress plugin. Once your site is connected to an affiliate program, the plugin adds the storefront tracker and sends eligible FluentCart orders to Referly. You manage your affiliates, commissions and coupons in Referly.
+
+![Referly and FluentCart connected by sync arrows](/images/integrations/fluentcart/hero.png)
+
+## What the FluentCart integration can and can't do
+
+| What you want to track | Does FluentCart cover it? |
+| --- | --- |
+| **Affiliate link clicks** | The plugin adds Referly's tracker to your WordPress site. Verify it and test the full journey through checkout. |
+| **Paid orders** | Referly can attribute an initial paid order using the referral captured at checkout or an assigned affiliate coupon code. |
+| **Affiliate coupon codes** | Create and manage FluentCart coupons in Referly and assign codes to affiliates. A customer can use an assigned code without clicking an affiliate link. |
+| **Product-based commissions** | FluentCart product information can be used in [product-based commission plans](/help-center/getting-started/commissions/product-based). |
+| **Tax and shipping** | Order tax and shipping are sent separately for commission calculations, according to your program settings. |
+| **Subscription renewals** | Eligible paid renewals require an original attributed FluentCart sale. Free trials without one and subscriptions without verifiable original attribution aren't supported. |
+| **Refunds and cancellations** | Referly attempts to reverse the matching sale, subject to your program's refund window and payout rules. A partial refund can reverse the full commission. |
+| **Referly Atlas** | Optional. A separate Atlas store token connects the plugin to Atlas for ad tracking and FluentCart order reporting. |
+| **Orders without a captured referral or coupon** | The FluentCart affiliate order handler doesn't send initial orders with neither. Don't assume every store order will appear in your affiliate program. |
+
+## Before you start
+
+You'll need:
+
+- **A WordPress site with FluentCart active** and administrator access to install and configure plugins.
+- **A Referly account and affiliate program** to receive the site's referrals and sales.
+- **Referly plugin version 2.6.0 or later**, which adds FluentCart support. If that version isn't available in the WordPress plugin directory yet, wait for its release or use a copy supplied by Referly.
+- **A test affiliate and a way to place a paid test order**, so you can check attribution from the storefront through checkout.
+
+## Step 1: Install the Referly plugin
+
+<Steps>
+  <Step title="Open the FluentCart setup in Referly">
+    In your program, open **Settings → Integrations**, choose **FluentCart**, and open the setup guide.
+  </Step>
+  <Step title="Install the plugin in WordPress">
+    In WordPress, go to **Plugins → Add New Plugin** and search for **Referly**. Install the [Referly plugin](https://wordpress.org/plugins/referly-so/) and check that its version is 2.6.0 or later.
+  </Step>
+  <Step title="Activate the plugin">
+    Select **Activate** and make sure FluentCart is active too.
+  </Step>
+</Steps>
+
+![The FluentCart sales tracking setup in Referly, showing WordPress plugin installation instructions](/images/help-center/integrations/fluentcart-connect-dialog.png)
+
+<Note>
+  The screenshot may show an older plugin listing name. Search for **Referly** and check the plugin version before continuing. If you have an older ZIP-installed copy, follow the instructions in the setup guide before replacing it; keep your connection details available for reconnection.
+</Note>
+
+## Step 2: Connect your WordPress site
+
+<Steps>
+  <Step title="Open Referly in WordPress">
+    In your WordPress admin, open **Referly**, then its **Settings** tab.
+  </Step>
+  <Step title="Connect with Referly">
+    Select **Connect with Referly**. Sign in if prompted, choose the affiliate program for this site and approve the connection.
+  </Step>
+  <Step title="Check the signed connection">
+    Return to the FluentCart setup in Referly and check the **Signed plugin requests** panel for your site. If you can't use the connection flow, use the connection-key option in that panel and paste the key into the plugin's settings.
+  </Step>
+</Steps>
+
+An approved signed WordPress connection is required before FluentCart orders are placed. A connected site in the signing panel confirms the connection, but it doesn't prove that an order was received. Marking the setup step complete doesn't verify order delivery either.
+
+![The Signed plugin requests panel in Referly's FluentCart setup, showing a connected WordPress site](/images/help-center/integrations/fluentcart-verify-tracker.png)
+
+<Note>
+  The screenshot is an example; its site address, dates and version information may differ from yours.
+</Note>
+
+## Step 3: Verify the tracker and choose your tracking methods
+
+In the integration setup, verify the tracking script against your **published storefront URL**, not your WordPress admin address. Open an affiliate link in a private window and check that its click appears in Referly.
+
+Enable the methods you want under [Tracking methods](/help-center/settings/program/tracking-methods):
+
+### Referral links
+
+Give each affiliate their Referly link and make sure the store URL is included in your program's landing page settings. The plugin captures the referral during checkout and attaches it to the FluentCart order. Test the same storefront and checkout flow your customers use.
+
+### Affiliate coupons
+
+In **Coupons** in Referly, choose **FluentCart** as the source, create a coupon for the connected site and assign its promo codes to affiliates. See [Create coupons](/help-center/engage/coupons/create).
+
+FluentCart coupon settings in Referly include supported dates, redemption limits and customer or product restrictions. The form shows the available options. For duration, select **Forever** and use the start and expiry dates when you need to limit when a coupon can be redeemed. First-order-only and minimum-quantity rules don't have equivalent FluentCart conditions in this integration.
+
+Deleting a Referly-managed coupon in FluentCart doesn't automatically delete it in Referly: FluentCart doesn't provide a coupon-deleted event for Referly to receive. If you delete it in FluentCart, delete it in Referly too.
+
+## How Referly attributes an order
+
+For an initial paid order, the plugin sends a referral captured at checkout and any applied coupon codes. Referly first tries to identify an affiliate from the captured referral, then checks the applied codes for a matching affiliate if needed. A coupon must be linked to an affiliate in the connected program to credit them.
+
+A recorded click alone doesn't guarantee that the order was attributed: the referral must reach checkout, or the order must use a recognised affiliate code. Test links and codes separately so you can tell which method worked.
+
+## Step 4: Place a test order
+
+<Steps>
+  <Step title="Open an affiliate link">
+    Copy a test affiliate's link from Referly and open it in a private window. Confirm the click appears on the affiliate's record.
+  </Step>
+  <Step title="Complete checkout">
+    Add a product and place an order using your normal checkout. Confirm the order is marked **Paid** in FluentCart; an order waiting for payment won't be reported as a paid sale.
+  </Step>
+  <Step title="Check Referly">
+    Look for the customer, sale and reward in Referly. Confirm the affiliate and, if applicable, the product-based commission.
+  </Step>
+  <Step title="Test a coupon separately">
+    In a fresh private window, place a paid order using a promo code assigned to your test affiliate. Check that the correct affiliate receives credit.
+  </Step>
+  <Step title="Test refunds if needed">
+    Refund or cancel a test order and review the sale and reward in Referly. Automatic reversal depends on your refund window and payout rules.
+  </Step>
+</Steps>
+
+## Refunds, cancellations and renewals
+
+FluentCart refunds and cancellations can reverse an eligible sale in Referly. **A partial refund reverses the full commission**, not a proportional amount. A reward already paid, included in a payout batch or outside the applicable refund window may not be reversed automatically; review it in Referly. See [Refunds](/help-center/manage/rewards/refunds) and [Reward holds](/help-center/manage/rewards/holds).
+
+For a subscription renewal, Referly needs the original attributed FluentCart sale to establish the affiliate. A free trial without an original attributed sale, or a renewal whose original attribution can't be verified, isn't supported by this renewal flow.
+
+If you change a refunded or cancelled order back to paid, review the sale and reward in Referly rather than assuming it was restored. Atlas order restoration is not covered by the current FluentCart flow.
+
+## Using Referly Atlas
+
+Atlas is optional and has a separate connection from your affiliate program. In Atlas, add a store and select **FluentCart**, then follow the setup to generate a store token. In WordPress, open the Referly plugin's Atlas settings, enter the token and verify it.
+
+The plugin can then send FluentCart order and refund data to Atlas. An affiliate program connection isn't required for an Atlas-only store, and the affiliate program ID and Atlas store ID can be different. Test a visit and an order in Atlas after connecting; a verified token alone doesn't confirm that events have arrived.
+
+## Disconnecting your store
+
+In Referly, open **Settings → Integrations**, select **FluentCart** and choose **Disconnect**. If you also use Atlas and want to stop Atlas tracking, disconnect its token separately in the WordPress plugin. Deactivate the plugin in WordPress only if you no longer need it for any Referly connection on the site.
+
+Don't rely on orders placed while disconnected being automatically recovered after reconnecting.
+
+## Troubleshooting
+
+<AccordionGroup>
+  <Accordion title="The tracking script isn't detected">
+    Confirm the plugin is active and connected to the intended program. Verify your published storefront URL, clear your WordPress or CDN cache, and try again in a private window.
+  </Accordion>
+  <Accordion title="The site isn't showing as signed">
+    Update the plugin to version 2.6.0 or later, then use **Connect with Referly** in its WordPress settings and approve the intended program. If that flow isn't available, create a connection key in the signed-requests panel and paste it into the plugin.
+  </Accordion>
+  <Accordion title="A click was recorded but the order wasn't credited">
+    Confirm the order is **Paid**, the signed connection was approved before the order, and the customer used your normal checkout. Repeat the test in a fresh private window and check that the referral reaches checkout.
+  </Accordion>
+  <Accordion title="A coupon didn't credit the affiliate">
+    Check that coupon tracking is enabled, the coupon belongs to the connected FluentCart site, and the promo code is assigned to the intended affiliate. Test the code in a separate session without an affiliate link.
+  </Accordion>
+  <Accordion title="A coupon change is waiting to sync">
+    Check the coupon's status in Referly and confirm the WordPress site is reachable and still connected. Retry if Referly offers that option, or contact support if it remains pending.
+  </Accordion>
+  <Accordion title="A refund didn't reverse the reward">
+    Confirm the original sale exists in Referly and review its reward and refund window. Rewards already paid or otherwise ineligible for automatic reversal may need a manual adjustment.
+  </Accordion>
+  <Accordion title="Atlas isn't showing visits or orders">
+    Confirm the Atlas token is verified separately in the plugin, then visit the storefront and place a paid test order. Check the correct Atlas store; a successful token verification doesn't confirm event delivery.
+  </Accordion>
+</AccordionGroup>
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Create coupons" icon="ticket" href="/help-center/engage/coupons/create" arrow>
+    Create and assign affiliate coupon codes.
+  </Card>
+  <Card title="Product-based commissions" icon="box" href="/help-center/getting-started/commissions/product-based" arrow>
+    Set commission rules for products.
+  </Card>
+  <Card title="Refunds" icon="rotate-left" href="/help-center/manage/rewards/refunds" arrow>
+    Learn how refunds affect rewards.
+  </Card>
+  <Card title="Integrations overview" icon="grid-2" href="/help-center/integrations/overview" arrow>
+    Explore other ways to connect Referly.
+  </Card>
+</Columns>
